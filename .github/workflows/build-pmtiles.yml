@@ -1,0 +1,37 @@
+name: Build PMTiles
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'data/kampus.geojson'
+      - 'scripts/prepare_geojson.py'
+      - '.github/workflows/build-pmtiles.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Persiapan GeoJSON
+        run: python3 scripts/prepare_geojson.py
+      - name: Instal Tippecanoe 2.53.0
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential libsqlite3-dev zlib1g-dev
+          git clone --depth 1 --branch 2.53.0 https://github.com/felt/tippecanoe.git /tmp/tippecanoe
+          make -C /tmp/tippecanoe -j2 tippecanoe
+          sudo cp /tmp/tippecanoe/tippecanoe /usr/local/bin/
+          tippecanoe --version
+      - name: Konversi GeoJSON ke PMTiles MVT
+        run: |
+          mkdir -p tiles
+          tippecanoe -f -o tiles/kampus-ulbi.pmtiles -l kampus -Z 13 -z 19 -r1 --no-feature-limit --no-tile-size-limit data/kampus-tiles.geojson
+      - name: Simpan arsip sebagai artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kampus-ulbi-pmtiles
+          path: tiles/kampus-ulbi.pmtiles
+          if-no-files-found: error

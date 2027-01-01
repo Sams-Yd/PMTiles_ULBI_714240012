@@ -1,0 +1,646 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5752547,
+              -6.873216
+            ],
+            [
+              107.5752265,
+              -6.8735852
+            ],
+            [
+              107.5757885,
+              -6.8736264
+            ],
+            [
+              107.5758146,
+              -6.8732634
+            ],
+            [
+              107.5752547,
+              -6.873216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Gedung Fakultas Vokasi",
+        "kategori": "Akademik",
+        "deskripsi": "Area gedung yang digunakan untuk kegiatan akademik vokasi.",
+        "luas_perkiraan_m2": 2524.4,
+        "feature_id": "ULBI-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5755401,
+              -6.8736907
+            ],
+            [
+              107.575507,
+              -6.8738674
+            ],
+            [
+              107.5758196,
+              -6.8739249
+            ],
+            [
+              107.5758517,
+              -6.8737461
+            ],
+            [
+              107.5755401,
+              -6.8736907
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Gedung Rektorat",
+        "kategori": "Administrasi",
+        "deskripsi": "Area pusat administrasi dan pimpinan universitas.",
+        "luas_perkiraan_m2": 700.4,
+        "feature_id": "ULBI-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5761667,
+              -6.8724846
+            ],
+            [
+              107.5760995,
+              -6.8729479
+            ],
+            [
+              107.5764452,
+              -6.8730009
+            ],
+            [
+              107.5765129,
+              -6.8725411
+            ],
+            [
+              107.5761667,
+              -6.8724846
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Gedung FLTB",
+        "kategori": "Akademik",
+        "deskripsi": "Area fasilitas akademik Fakultas Logistik, Teknologi, dan Bisnis (nama sesuai referensi tugas).",
+        "luas_perkiraan_m2": 1996.4,
+        "feature_id": "ULBI-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5760237,
+              -6.8732824
+            ],
+            [
+              107.5759685,
+              -6.8736594
+            ],
+            [
+              107.5762242,
+              -6.8737015
+            ],
+            [
+              107.5762815,
+              -6.8733214
+            ],
+            [
+              107.5760237,
+              -6.8732824
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Auditorium ULBI",
+        "kategori": "Fasilitas",
+        "deskripsi": "Area auditorium untuk kegiatan akademik dan pertemuan kampus.",
+        "luas_perkiraan_m2": 1215.6,
+        "feature_id": "ULBI-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5765394,
+              -6.873161
+            ],
+            [
+              107.576506,
+              -6.873439
+            ],
+            [
+              107.5768151,
+              -6.8734771
+            ],
+            [
+              107.5768485,
+              -6.8732032
+            ],
+            [
+              107.5765394,
+              -6.873161
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Gedung Olahraga",
+        "kategori": "Olahraga",
+        "deskripsi": "Area fasilitas olahraga di lingkungan kampus.",
+        "luas_perkiraan_m2": 1058.8,
+        "feature_id": "ULBI-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57551,
+              -6.8725525
+            ],
+            [
+              107.5754625,
+              -6.8730176
+            ],
+            [
+              107.5758374,
+              -6.8730559
+            ],
+            [
+              107.5758855,
+              -6.872595
+            ],
+            [
+              107.57551,
+              -6.8725525
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Asrama Putri Anggrek",
+        "kategori": "Hunian",
+        "deskripsi": "Area asrama mahasiswa putri menurut referensi pemetaan kampus.",
+        "luas_perkiraan_m2": 2146.5,
+        "feature_id": "ULBI-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5768134,
+              -6.872179
+            ],
+            [
+              107.5767481,
+              -6.8726278
+            ],
+            [
+              107.5770732,
+              -6.8726779
+            ],
+            [
+              107.5771362,
+              -6.8722276
+            ],
+            [
+              107.5768134,
+              -6.872179
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Asrama Putra Rafflesia",
+        "kategori": "Hunian",
+        "deskripsi": "Area asrama mahasiswa putra menurut referensi pemetaan kampus.",
+        "luas_perkiraan_m2": 1818.4,
+        "feature_id": "ULBI-07"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5767632,
+              -6.8727555
+            ],
+            [
+              107.5767263,
+              -6.8730155
+            ],
+            [
+              107.5769877,
+              -6.8730534
+            ],
+            [
+              107.5770258,
+              -6.8727936
+            ],
+            [
+              107.5767632,
+              -6.8727555
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Lapangan Tenis",
+        "kategori": "Olahraga",
+        "deskripsi": "Area lapangan tenis berdasarkan generalisasi sudut area.",
+        "luas_perkiraan_m2": 849.6,
+        "feature_id": "ULBI-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5759,
+              -6.872941
+            ],
+            [
+              107.575966,
+              -6.87295
+            ],
+            [
+              107.576036,
+              -6.872791
+            ],
+            [
+              107.576104,
+              -6.872676
+            ],
+            [
+              107.576012,
+              -6.872631
+            ],
+            [
+              107.575941,
+              -6.87277
+            ],
+            [
+              107.5759,
+              -6.872941
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Masjid Nurul Ilmi",
+        "kategori": "Ibadah",
+        "deskripsi": "Area fasilitas ibadah di lingkungan kampus.",
+        "luas_perkiraan_m2": 345.6,
+        "feature_id": "ULBI-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576568,
+              -6.873464
+            ],
+            [
+              107.576558,
+              -6.873494
+            ],
+            [
+              107.576641,
+              -6.873506
+            ],
+            [
+              107.576631,
+              -6.87357
+            ],
+            [
+              107.576831,
+              -6.873594
+            ],
+            [
+              107.576845,
+              -6.873497
+            ],
+            [
+              107.576568,
+              -6.873464
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Koperasi dan Kantin",
+        "kategori": "Fasilitas",
+        "deskripsi": "Area fasilitas koperasi dan kantin mahasiswa berdasarkan referensi.",
+        "luas_perkiraan_m2": 272.1,
+        "feature_id": "ULBI-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576497,
+              -6.873531
+            ],
+            [
+              107.576488,
+              -6.873612
+            ],
+            [
+              107.576577,
+              -6.87363
+            ],
+            [
+              107.576591,
+              -6.873547
+            ],
+            [
+              107.576497,
+              -6.873531
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Fasilitas Praktik Vokasi",
+        "kategori": "Akademik",
+        "deskripsi": "Area yang ditandai sebagai fasilitas praktik vokasi pada peta referensi.",
+        "luas_perkiraan_m2": 94.1,
+        "feature_id": "ULBI-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575491,
+              -6.873909
+            ],
+            [
+              107.575403,
+              -6.874212
+            ],
+            [
+              107.575653,
+              -6.874309
+            ],
+            [
+              107.575726,
+              -6.873965
+            ],
+            [
+              107.575491,
+              -6.873909
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Area Parkir Kendaraan",
+        "kategori": "Parkir",
+        "deskripsi": "Area parkir kendaraan di bagian selatan kampus menurut peta referensi.",
+        "luas_perkiraan_m2": 1033.9,
+        "feature_id": "ULBI-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575834,
+            -6.874458
+          ],
+          [
+            107.575855,
+            -6.874419
+          ],
+          [
+            107.575813,
+            -6.874224
+          ],
+          [
+            107.575858,
+            -6.874031
+          ],
+          [
+            107.576332,
+            -6.873695
+          ],
+          [
+            107.576404,
+            -6.873574
+          ],
+          [
+            107.576491,
+            -6.873047
+          ],
+          [
+            107.576571,
+            -6.873016
+          ],
+          [
+            107.576622,
+            -6.872935
+          ],
+          [
+            107.576769,
+            -6.872124
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Jalur Akses Utama Kampus",
+        "kategori": "Akses",
+        "deskripsi": "Representasi jalur internal dari sisi selatan menuju bagian utara kampus.",
+        "panjang_perkiraan_m": 298.9,
+        "feature_id": "ULBI-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575916,
+            -6.873987
+          ],
+          [
+            107.575494,
+            -6.873884
+          ],
+          [
+            107.57542,
+            -6.873811
+          ],
+          [
+            107.575239,
+            -6.873783
+          ],
+          [
+            107.575152,
+            -6.873592
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Jalur Penghubung Area Parkir",
+        "kategori": "Akses",
+        "deskripsi": "Jalur referensi menuju area parkir sisi barat kampus.",
+        "panjang_perkiraan_m": 102.9,
+        "feature_id": "ULBI-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.576488,
+            -6.873037
+          ],
+          [
+            107.576242,
+            -6.873006
+          ],
+          [
+            107.576008,
+            -6.872975
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Jalur Penghubung FLTB dan Masjid",
+        "kategori": "Akses",
+        "deskripsi": "Jalur referensi dari akses utama menuju fasilitas ibadah.",
+        "panjang_perkiraan_m": 53.5,
+        "feature_id": "ULBI-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5756796,
+          -6.8738073
+        ]
+      },
+      "properties": {
+        "name": "Titik Referensi Rektorat",
+        "kategori": "Administrasi",
+        "deskripsi": "Titik representatif untuk identifikasi lokasi Rektorat.",
+        "feature_id": "ULBI-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5755211,
+          -6.8734227
+        ]
+      },
+      "properties": {
+        "name": "Titik Referensi Fakultas Vokasi",
+        "kategori": "Akademik",
+        "deskripsi": "Titik representatif lokasi fakultas vokasi.",
+        "feature_id": "ULBI-17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.575993,
+          -6.872783
+        ]
+      },
+      "properties": {
+        "name": "Titik Referensi Masjid",
+        "kategori": "Ibadah",
+        "deskripsi": "Titik representatif area Masjid Nurul Ilmi.",
+        "feature_id": "ULBI-18"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.575834,
+          -6.874458
+        ]
+      },
+      "properties": {
+        "name": "Titik Awal Akses Selatan",
+        "kategori": "Akses",
+        "deskripsi": "Titik awal representatif jalur akses kampus pada peta referensi.",
+        "feature_id": "ULBI-19"
+      }
+    }
+  ]
+}

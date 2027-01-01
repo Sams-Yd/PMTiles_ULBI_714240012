@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WebGIS PMTiles kampus ULBI dengan vector tiles dan MapLibre GL JS.">
+  <title>ULBI Vector Atlas | PMTiles</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand">
+      <div class="mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div><h1>ULBI Vector Atlas</h1><p>PMTiles · MapLibre GL JS</p></div>
+    </div>
+    <div class="author"><strong>Samshi Yudha</strong><span>714240012 · D4 TI 3A</span></div>
+  </header>
+  <main class="workspace">
+    <aside class="sidebar">
+      <section class="section source-section">
+        <div class="section-title"><h2>Sumber data</h2><span id="connection" class="connection" data-kind="loading">Memuat</span></div>
+        <form id="source-form">
+          <label for="source-url">URL arsip PMTiles</label>
+          <input type="url" id="source-url" required placeholder="https://…/kampus-ulbi.pmtiles" autocomplete="off">
+          <button type="submit" id="load-source" class="primary">Hubungkan arsip</button>
+        </form>
+        <p class="helper">Gunakan URL publik arsip PMTiles di Supabase Storage atau file lokal dari server Node.js.</p>
+        <div class="diagnostic" id="diagnostic" aria-live="polite">Menyiapkan koneksi arsip…</div>
+      </section>
+      <section class="section">
+        <h2>Informasi arsip</h2>
+        <dl class="metrics">
+          <div><dt>Format</dt><dd id="metric-format">—</dd></div>
+          <div><dt>Zoom</dt><dd id="metric-zoom">—</dd></div>
+          <div><dt>Layer</dt><dd id="metric-layer">—</dd></div>
+          <div><dt>Tile tersedia</dt><dd id="metric-tiles">—</dd></div>
+        </dl>
+      </section>
+      <section class="section">
+        <h2>Lapisan peta</h2>
+        <div class="layers">
+          <label><input type="checkbox" id="toggle-polygon" checked><i class="legend area"></i><span>Gedung dan area</span></label>
+          <label><input type="checkbox" id="toggle-line" checked><i class="legend line"></i><span>Jalur akses</span></label>
+          <label><input type="checkbox" id="toggle-point" checked><i class="legend point"></i><span>Titik referensi</span></label>
+          <label><input type="checkbox" id="toggle-basemap" checked><i class="legend base"></i><span>Peta dasar</span></label>
+        </div>
+      </section>
+      <section class="section object-section">
+        <h2>Objek terpilih</h2>
+        <div id="object-info" class="object-info" aria-live="polite">
+          <p class="muted">Klik objek pada peta untuk melihat informasi.</p>
+        </div>
+      </section>
+      <div class="notice">Geometri tugas merupakan perkiraan digitasi dari referensi publik, bukan hasil survei lapangan.</div>
+    </aside>
+    <section class="map-shell" aria-label="Peta vektor interaktif">
+      <div id="map"></div>
+      <div class="map-top">
+        <div id="map-status" class="map-status" role="status">Menyiapkan MapLibre…</div>
+        <button type="button" id="recenter" class="map-button" disabled>Fokus ke area</button>
+      </div>
+      <div id="empty-map" class="empty-map"><h2>Memuat peta</h2><p>Membaca arsip PMTiles…</p></div>
+      <div id="coords" class="coords">Longitude — · Latitude —</div>
+    </section>
+  </main>
+  <footer>Visualisasi tile vektor · HTTP Range Request · Sistem Informasi Geografis</footer>
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pmtiles@4.3.0/dist/pmtiles.js"></script>
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

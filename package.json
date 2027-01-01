@@ -1,0 +1,11 @@
+{
+  "name": "pmtiles-ulbi-714240012",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebGIS MapLibre GL JS dan PMTiles oleh Samshi Yudha",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check app.js && node --check server.mjs"
+  }
+}

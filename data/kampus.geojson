@@ -1,0 +1,919 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pemetaan Fasilitas Kampus ULBI - 714240012 Samshi Yudha",
+  "bbox": [
+    107.575152,
+    -6.874458,
+    107.5771362,
+    -6.872124
+  ],
+  "metadata": {
+    "nama_mahasiswa": "Samshi Yudha",
+    "npm": "714240012",
+    "kelas": "D4 TI 3A",
+    "mata_kuliah": "Sistem Informasi Geografis",
+    "lokasi": "Kampus Universitas Logistik dan Bisnis Internasional, Kota Bandung",
+    "alamat": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+    "referensi_alamat": "https://ulbi.ac.id/kontak/",
+    "sistem_koordinat": "WGS 84 (EPSG:4326); urutan longitude, latitude",
+    "sumber_referensi_geometri": [
+      "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+      "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+    ],
+    "metode": "Pengolahan dan generalisasi referensi digitasi publik; atribut, skema kategori, simbol, luas/panjang perkiraan, dan titik referensi disusun tersendiri.",
+    "catatan": "Bukan hasil survei mandiri. Geometri, fungsi bangunan, dan jalur harus diperiksa pada citra atau lapangan sebelum dikumpulkan."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ULBI-01",
+      "properties": {
+        "name": "Gedung Fakultas Vokasi",
+        "kategori": "Akademik",
+        "deskripsi": "Area gedung yang digunakan untuk kegiatan akademik vokasi.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 2524.4,
+        "stroke": "#2563EB",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#2563EB",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5752547,
+              -6.873216
+            ],
+            [
+              107.5752265,
+              -6.8735852
+            ],
+            [
+              107.5757885,
+              -6.8736264
+            ],
+            [
+              107.5758146,
+              -6.8732634
+            ],
+            [
+              107.5752547,
+              -6.873216
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-02",
+      "properties": {
+        "name": "Gedung Rektorat",
+        "kategori": "Administrasi",
+        "deskripsi": "Area pusat administrasi dan pimpinan universitas.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 700.4,
+        "stroke": "#0F766E",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#0F766E",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5755401,
+              -6.8736907
+            ],
+            [
+              107.575507,
+              -6.8738674
+            ],
+            [
+              107.5758196,
+              -6.8739249
+            ],
+            [
+              107.5758517,
+              -6.8737461
+            ],
+            [
+              107.5755401,
+              -6.8736907
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-03",
+      "properties": {
+        "name": "Gedung FLTB",
+        "kategori": "Akademik",
+        "deskripsi": "Area fasilitas akademik Fakultas Logistik, Teknologi, dan Bisnis (nama sesuai referensi tugas).",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 1996.4,
+        "stroke": "#2563EB",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#2563EB",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5761667,
+              -6.8724846
+            ],
+            [
+              107.5760995,
+              -6.8729479
+            ],
+            [
+              107.5764452,
+              -6.8730009
+            ],
+            [
+              107.5765129,
+              -6.8725411
+            ],
+            [
+              107.5761667,
+              -6.8724846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-04",
+      "properties": {
+        "name": "Auditorium ULBI",
+        "kategori": "Fasilitas",
+        "deskripsi": "Area auditorium untuk kegiatan akademik dan pertemuan kampus.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 1215.6,
+        "stroke": "#D97706",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#D97706",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5760237,
+              -6.8732824
+            ],
+            [
+              107.5759685,
+              -6.8736594
+            ],
+            [
+              107.5762242,
+              -6.8737015
+            ],
+            [
+              107.5762815,
+              -6.8733214
+            ],
+            [
+              107.5760237,
+              -6.8732824
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-05",
+      "properties": {
+        "name": "Gedung Olahraga",
+        "kategori": "Olahraga",
+        "deskripsi": "Area fasilitas olahraga di lingkungan kampus.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 1058.8,
+        "stroke": "#16A34A",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#16A34A",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5765394,
+              -6.873161
+            ],
+            [
+              107.576506,
+              -6.873439
+            ],
+            [
+              107.5768151,
+              -6.8734771
+            ],
+            [
+              107.5768485,
+              -6.8732032
+            ],
+            [
+              107.5765394,
+              -6.873161
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-06",
+      "properties": {
+        "name": "Asrama Putri Anggrek",
+        "kategori": "Hunian",
+        "deskripsi": "Area asrama mahasiswa putri menurut referensi pemetaan kampus.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 2146.5,
+        "stroke": "#A855F7",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#A855F7",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57551,
+              -6.8725525
+            ],
+            [
+              107.5754625,
+              -6.8730176
+            ],
+            [
+              107.5758374,
+              -6.8730559
+            ],
+            [
+              107.5758855,
+              -6.872595
+            ],
+            [
+              107.57551,
+              -6.8725525
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-07",
+      "properties": {
+        "name": "Asrama Putra Rafflesia",
+        "kategori": "Hunian",
+        "deskripsi": "Area asrama mahasiswa putra menurut referensi pemetaan kampus.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 1818.4,
+        "stroke": "#A855F7",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#A855F7",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5768134,
+              -6.872179
+            ],
+            [
+              107.5767481,
+              -6.8726278
+            ],
+            [
+              107.5770732,
+              -6.8726779
+            ],
+            [
+              107.5771362,
+              -6.8722276
+            ],
+            [
+              107.5768134,
+              -6.872179
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-08",
+      "properties": {
+        "name": "Lapangan Tenis",
+        "kategori": "Olahraga",
+        "deskripsi": "Area lapangan tenis berdasarkan generalisasi sudut area.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Rata-rata posisi sudut dari dua digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 849.6,
+        "stroke": "#16A34A",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#16A34A",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5767632,
+              -6.8727555
+            ],
+            [
+              107.5767263,
+              -6.8730155
+            ],
+            [
+              107.5769877,
+              -6.8730534
+            ],
+            [
+              107.5770258,
+              -6.8727936
+            ],
+            [
+              107.5767632,
+              -6.8727555
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-09",
+      "properties": {
+        "name": "Masjid Nurul Ilmi",
+        "kategori": "Ibadah",
+        "deskripsi": "Area fasilitas ibadah di lingkungan kampus.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+        "metode": "Generalisasi bentuk area dari digitasi referensi publik; bukan batas ukur resmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 345.6,
+        "stroke": "#D97706",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#D97706",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5759,
+              -6.872941
+            ],
+            [
+              107.575966,
+              -6.87295
+            ],
+            [
+              107.576036,
+              -6.872791
+            ],
+            [
+              107.576104,
+              -6.872676
+            ],
+            [
+              107.576012,
+              -6.872631
+            ],
+            [
+              107.575941,
+              -6.87277
+            ],
+            [
+              107.5759,
+              -6.872941
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-10",
+      "properties": {
+        "name": "Koperasi dan Kantin",
+        "kategori": "Fasilitas",
+        "deskripsi": "Area fasilitas koperasi dan kantin mahasiswa berdasarkan referensi.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+        "metode": "Generalisasi bentuk area dari digitasi referensi publik.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 272.1,
+        "stroke": "#D97706",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#D97706",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576568,
+              -6.873464
+            ],
+            [
+              107.576558,
+              -6.873494
+            ],
+            [
+              107.576641,
+              -6.873506
+            ],
+            [
+              107.576631,
+              -6.87357
+            ],
+            [
+              107.576831,
+              -6.873594
+            ],
+            [
+              107.576845,
+              -6.873497
+            ],
+            [
+              107.576568,
+              -6.873464
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-11",
+      "properties": {
+        "name": "Fasilitas Praktik Vokasi",
+        "kategori": "Akademik",
+        "deskripsi": "Area yang ditandai sebagai fasilitas praktik vokasi pada peta referensi.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+        "metode": "Generalisasi bentuk area dari digitasi referensi publik.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 94.1,
+        "stroke": "#2563EB",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#2563EB",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576497,
+              -6.873531
+            ],
+            [
+              107.576488,
+              -6.873612
+            ],
+            [
+              107.576577,
+              -6.87363
+            ],
+            [
+              107.576591,
+              -6.873547
+            ],
+            [
+              107.576497,
+              -6.873531
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-12",
+      "properties": {
+        "name": "Area Parkir Kendaraan",
+        "kategori": "Parkir",
+        "deskripsi": "Area parkir kendaraan di bagian selatan kampus menurut peta referensi.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+        "metode": "Generalisasi bentuk area dari digitasi referensi publik.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "luas_perkiraan_m2": 1033.9,
+        "stroke": "#64748B",
+        "stroke-width": 2,
+        "stroke-opacity": 0.95,
+        "fill": "#64748B",
+        "fill-opacity": 0.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575491,
+              -6.873909
+            ],
+            [
+              107.575403,
+              -6.874212
+            ],
+            [
+              107.575653,
+              -6.874309
+            ],
+            [
+              107.575726,
+              -6.873965
+            ],
+            [
+              107.575491,
+              -6.873909
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-13",
+      "properties": {
+        "name": "Jalur Akses Utama Kampus",
+        "kategori": "Akses",
+        "deskripsi": "Representasi jalur internal dari sisi selatan menuju bagian utara kampus.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Generalisasi jalur referensi publik; bukan rute navigasi terverifikasi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "panjang_perkiraan_m": 298.9,
+        "stroke": "#E11D48",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575834,
+            -6.874458
+          ],
+          [
+            107.575855,
+            -6.874419
+          ],
+          [
+            107.575813,
+            -6.874224
+          ],
+          [
+            107.575858,
+            -6.874031
+          ],
+          [
+            107.576332,
+            -6.873695
+          ],
+          [
+            107.576404,
+            -6.873574
+          ],
+          [
+            107.576491,
+            -6.873047
+          ],
+          [
+            107.576571,
+            -6.873016
+          ],
+          [
+            107.576622,
+            -6.872935
+          ],
+          [
+            107.576769,
+            -6.872124
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-14",
+      "properties": {
+        "name": "Jalur Penghubung Area Parkir",
+        "kategori": "Akses",
+        "deskripsi": "Jalur referensi menuju area parkir sisi barat kampus.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+        "metode": "Generalisasi jalur referensi publik; bukan rute navigasi terverifikasi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "panjang_perkiraan_m": 102.9,
+        "stroke": "#E11D48",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575916,
+            -6.873987
+          ],
+          [
+            107.575494,
+            -6.873884
+          ],
+          [
+            107.57542,
+            -6.873811
+          ],
+          [
+            107.575239,
+            -6.873783
+          ],
+          [
+            107.575152,
+            -6.873592
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-15",
+      "properties": {
+        "name": "Jalur Penghubung FLTB dan Masjid",
+        "kategori": "Akses",
+        "deskripsi": "Jalur referensi dari akses utama menuju fasilitas ibadah.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+        "metode": "Generalisasi jalur referensi publik; bukan rute navigasi terverifikasi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "panjang_perkiraan_m": 53.5,
+        "stroke": "#E11D48",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.576488,
+            -6.873037
+          ],
+          [
+            107.576242,
+            -6.873006
+          ],
+          [
+            107.576008,
+            -6.872975
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-16",
+      "properties": {
+        "name": "Titik Referensi Rektorat",
+        "kategori": "Administrasi",
+        "deskripsi": "Titik representatif untuk identifikasi lokasi Rektorat.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Titik rata-rata koordinat sudut poligon referensi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "marker-color": "#0F766E",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5756796,
+          -6.8738073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-17",
+      "properties": {
+        "name": "Titik Referensi Fakultas Vokasi",
+        "kategori": "Akademik",
+        "deskripsi": "Titik representatif lokasi fakultas vokasi.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Titik rata-rata koordinat sudut poligon referensi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "marker-color": "#2563EB",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5755211,
+          -6.8734227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-18",
+      "properties": {
+        "name": "Titik Referensi Masjid",
+        "kategori": "Ibadah",
+        "deskripsi": "Titik representatif area Masjid Nurul Ilmi.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+        "metode": "Titik interior perkiraan area Masjid Nurul Ilmi.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "marker-color": "#D97706",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.575993,
+          -6.872783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ULBI-19",
+      "properties": {
+        "name": "Titik Awal Akses Selatan",
+        "kategori": "Akses",
+        "deskripsi": "Titik awal representatif jalur akses kampus pada peta referensi.",
+        "npm": "714240012",
+        "nama_mahasiswa": "Samshi Yudha",
+        "kelas": "D4 TI 3A",
+        "alamat_kampus": "Jl. Sariasih No. 54, Sarijadi, Sukasari, Kota Bandung, Jawa Barat",
+        "sumber_geometri": [
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240013_mohammadisa_sig_mapulbi.geojson",
+          "https://github.com/24A-TI-ULBI/sig-3a/blob/main/714240005_AlifSatriaRaghib.geojson"
+        ],
+        "metode": "Titik turunan dari awal garis akses utama.",
+        "status_validasi": "Perkiraan digitasi referensi publik; perlu validasi peta/citra atau survei lapangan.",
+        "marker-color": "#E11D48",
+        "marker-size": "medium",
+        "marker-symbol": "circle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.575834,
+          -6.874458
+        ]
+      }
+    }
+  ]
+}
